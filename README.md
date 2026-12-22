@@ -134,6 +134,10 @@ More examples are on the [website](https://aksoft.kz/en/ak-commander/#examples).
 
 ---
 
+## Official MCP Registry
+
+Listed as **`io.github.Tumar-Aksoft/ak-commander`** (v0.5.0, remote Streamable HTTP): [registry listing](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.Tumar-Aksoft/ak-commander).
+
 ## Releases / Релизы
 
 Only compiled binaries and checksums are attached to releases. No source code is published.
