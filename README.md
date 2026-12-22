@@ -138,7 +138,7 @@ More examples are on the [website](https://aksoft.kz/en/ak-commander/#examples).
 
 [![AK Commander MCP connector](https://glama.ai/mcp/connectors/io.github.Tumar-Aksoft/ak-commander/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Tumar-Aksoft/ak-commander)
 
-Listed as **`io.github.Tumar-Aksoft/ak-commander`** (v0.5.1, remote Streamable HTTP): [registry listing](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.Tumar-Aksoft/ak-commander).
+Listed as **`io.github.Tumar-Aksoft/ak-commander`** (v0.5.2, remote Streamable HTTP): [registry listing](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.Tumar-Aksoft/ak-commander).
 
 Glama connector: [AK Commander on Glama](https://glama.ai/mcp/connectors/io.github.Tumar-Aksoft/ak-commander).
 
